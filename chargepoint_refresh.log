@@ -5097,3 +5097,12 @@
 [2026-12-29 01:25:02] Wrote /home/runner/work/PMalert/PMalert/unreachable_new.csv — 221 distinct Level 2 chargers unreachable so far this week (2026-W53)
 [2026-12-29 01:25:02] Wrote /home/runner/work/PMalert/PMalert/pm_new.csv — 0 distinct Level 3 power module faults so far this week (2026-W53)
 [2026-12-29 01:25:02] Wrote /home/runner/work/PMalert/PMalert/status_latest_slim.csv with 1,704 rows
+[2026-12-29 14:18:47] Working dir: /home/runner/work/PMalert/PMalert
+[2026-12-29 14:18:47] Fetching stations via getStations…
+[2026-12-29 14:18:59] Fetching status for 1854 stations (concurrency=20)…
+[2026-12-29 14:19:25] Fetching load for 1854 stations (concurrency=20)…
+[2026-12-29 14:20:14] Wrote /home/runner/work/PMalert/PMalert/alerts_unreachable_gt24.json with 199 alert(s)
+[2026-12-29 14:20:14] Wrote /home/runner/work/PMalert/PMalert/unreachable_event_counts.csv with 1,857 rows
+[2026-12-29 14:20:14] Wrote /home/runner/work/PMalert/PMalert/unreachable_new.csv — 227 distinct Level 2 chargers unreachable so far this week (2026-W53)
+[2026-12-29 14:20:14] Wrote /home/runner/work/PMalert/PMalert/pm_new.csv — 0 distinct Level 3 power module faults so far this week (2026-W53)
+[2026-12-29 14:20:14] Wrote /home/runner/work/PMalert/PMalert/status_latest_slim.csv with 1,704 rows
